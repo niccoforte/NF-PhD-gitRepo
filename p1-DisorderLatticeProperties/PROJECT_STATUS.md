@@ -47,10 +47,15 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   gives 7.756 GPa by Mohr and 7.781 GPa by B21 homogenisation. The finite
   ungripped and gripped controls give 8.099 and 8.430 GPa. The adopted
   7.400 GPa is the periodic fracture reference E_y under the separate
-  prismatic reduction. All 28 disordered UAT pilot input decks request
-  clamp nodal histories and body field output. Verify
-  archived body-field sampling and use a common gauge in both terms of
-  the kagome modulus ratio before recalculating the population.
+  prismatic reduction. The 28 disordered UAT archives have 5 ms body fields
+  and 0.5 ms grip histories. The staged check estimates body stiffness from
+  the native grip slope and its source-specific linear frame correction.
+  It retains 28 ductility and 26 work endpoints with body-strain interpolation.
+  Matching the kagome gauges shifts pilot toughness by less than 0.5%.
+  All 8,004 ordered and disordered pairs pass physical-joint matching.
+  Of 26 legacy C(T) exclusions, 19 yield KJ on native replay, six have
+  negative signed plastic work and one has earlier damage.
+  [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
   [Periodic UAT gauge check](Z:/p1/sims/Ti/Validation/audit/controls/periodic-uat-body-histories/README.md)
   Full population integration remains open. The approved Mohr–B21 comparison
   is assigned to Appendix C after the stiffness-matrix methods for the

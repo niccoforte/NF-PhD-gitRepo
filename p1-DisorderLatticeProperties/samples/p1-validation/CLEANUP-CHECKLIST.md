@@ -56,6 +56,11 @@ instructions. Refresh them before the final review.
   studies are linked from the gauge evidence. Keep the original pilot
   receipt while other checks depend on its fingerprint.
   [Periodic UAT gauge evidence](Z:/p1/sims/Ti/Validation/audit/controls/periodic-uat-body-histories/README.md)
+- [ ] Review the cohort census, joint-check scripts, UAT field and gauge
+  qualification, C(T) native preflight and read-cache directory under
+  `C:/temp/p1-disorder-conversion`. Preserve the verified cohort manifest
+  and source provenance used by the population replay before cleanup.
+  [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
 - [ ] Reconcile Excel values, formulas, audit additions and chart links with the
   accepted results. Retain the original literature digitisation. Remove redundant
   audit sheets and backups only after verified recovery and manuscript integration.

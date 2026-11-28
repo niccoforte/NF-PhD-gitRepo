@@ -87,9 +87,14 @@ This replaces accumulated superseded proposals; it is the single task register.
   estimates, 1,942 pass and 22 are newly window-sensitive (5.02–5.83%).
   All estimates are finite. The transfer replay uses the declared time schedule.
   [Evidence](Z:/p1/sims/Ti/Validation/audit/production/hex-uat-cutoff-requalification.json)
-- [ ] Transfer native-event and censoring rules before population replacement.
-  All 8,000 disorder IDs have paired INP/ODB files in the archive by filename.
-  Check geometry identity, observed support and metric eligibility at replay.
+- [x] Verify the archived cohort and legacy exclusions. All 8,000 disordered
+  pairs and four periodic pairs have matching source joint geometry.
+  Of 26 legacy-excluded C(T) cases, 19 yield KJ, six retain negative signed
+  plastic work and one shows earlier damage.
+- [ ] Transfer native-event and censoring rules to the staged population
+  entry point. Verify INP/ODB mesh identity, time support and metric
+  eligibility per record. Preserve the accepted P1-to-P2 data contract.
+  [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
 - [ ] Once all checks and population values are final, SimCheck passes the
   manuscript work to Corrections. Update the methods reference and relevant
   appendix with the approved cutoff table, qualification and its limitations,
@@ -151,9 +156,13 @@ This replaces accumulated superseded proposals; it is the single task register.
   and material. The ungripped and gripped finite body give 8.099 and
   8.430 GPa. The filtered body slope is 8.410 GPa.
   [FCC Abaqus controls](Z:/p1/sims/Ti/Validation/audit/controls/periodic-uat-body-histories/fcc-matched-reference/matched-abaqus-reference.json)
-- [ ] Requalify the main-body gauge on disordered UAT records. Match the
-  UAT gauge in both terms of the paired kagome modulus ratio before the
-  population recalculation.
+- [x] Check the disordered UAT main-body gauge on 28 archived cases. The
+  5 ms fields cannot directly support the initial fit. A source-specific
+  linear frame grip correction reproduces the two disordered Abaqus
+  elastic body moduli within 2.02%. The paired kagome KJ sensitivity is
+  below 0.5% in the seven-case pilot. Field reconstruction remains explicit
+  for later strain and work measurements.
+  [Gauge evidence](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md#uat-body-gauge)
 - [ ] Recompute saved property columns and audit restored UT/FT pair membership
   during the agreed population pass. No Props/MLdata rewrite has been performed.
 - [x] Qualify reusable-history C(T) k0 using the same initial-work rule and11
@@ -268,9 +277,10 @@ This replaces accumulated superseded proposals; it is the single task register.
   The strip's force imbalance and local-field mismatch leave C(T) transfer
   unresolved. The separate hexagonal work-partition qualification stays open.
   [Scope and limitations](Z:/p1/sims/Ti/Validation/audit/fcc-calibration/eta-verification/supervisor-20261123/report.md)
-- [ ] Replace exporter/event/filter/work/stiffness/modulus paths in place with
-  the settled implementation; no parallel legacy calculation options. Run a
-  representative end-to-end pilot before any population recalculation.
+- [ ] Wire the verified native paths into one restartable, staged population
+  replay. Check per-metric status and source-bound gauge provenance on a
+  small dry run. Replace the obsolete entry points when the new outputs
+  pass comparison, keeping the live P2 inputs isolated from the replay.
 
 ## Convergence and remaining validation
 
