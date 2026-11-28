@@ -70,6 +70,7 @@ Repository guidance is tracked with the code so a fresh checkout carries the sam
 - Project-specific guidance includes `p1-DisorderLatticeProperties/AGENTS.md`, `p2-DisorderML/AGENTS.md`, `p3-CFRP/AGENTS.md`, and `resources/AGENTS.md`.
 - Each paper has a `PROJECT_STATUS.md` for repository continuation and handoff: implementation state, verified runs, blockers, and the next computational task. These are independent Markdown files, not synced copies of Obsidian notes. Keep scientific planning and manuscript development in Obsidian; reference that context without maintaining a second detailed research plan here. Durable rules stay in `AGENTS.md`.
 - Repo-scoped skills live under `.agents/skills/`. `maintain-repo-guidance` keeps instructions synchronized, `validate-repo-change` selects proportionate checks, `review-p1-p2-data-contract` protects the FEA-to-ML producer-consumer boundary, and `operate-p2-hpc` loads cluster procedures only for relevant work.
+- `CLAUDE.md` lets Claude Code load the same guidance: it imports the root `AGENTS.md` and points to nested `AGENTS.md` files and `.agents/skills/`. It holds no separate rules.
 - Human-facing setup, structure, commands, workflows, and limitations belong in this README and must stay current whenever those facts change. Agent-specific routing, safety, and validation rules belong in the closest relevant `AGENTS.md`. Reusable procedures belong in a skill.
 - Current guidance should be edited in place; Git history records the chronology.
 
