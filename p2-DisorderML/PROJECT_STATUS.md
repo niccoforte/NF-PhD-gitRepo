@@ -1,5 +1,10 @@
 # p2 Implementation Status
 
+- Deferred candidate: mask curve/field supervision only after verified complete
+  loss of load-bearing capacity; preserve the fracture event and STATUS history.
+  The accuracy checklist records criterion/mask/evaluation safeguards. The work
+  cutoff remains separate; this note implements no filtering or training change.
+
 - 3 November: all 25 new production fits and both gates completed 0:0;
   queue empty. Immutable 0fec8bf: Features gate35173267/fits35173268–35173282;
   CNN/spatial gate35173283/fits35173284–35173293. Downloaded 450 files /

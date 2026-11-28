@@ -40,6 +40,21 @@ It has not been dispatched automatically. New submissions require explicit scope
   distinct from target-derived sudden-motion weighting. If revisited, invert
   affine scales first, mask valid triples and fit scales on TRAIN only; do not
   call recorded-index differences physical acceleration or use a large preset.
+- [ ] **Deferred candidate — verified post-failure target masking (28 November):**
+  compare the full-response control with curve/displacement supervision masked
+  strictly after verified complete loss of load-bearing capacity. Detached-strut
+  motion, contact and reaction ringing may dominate this tail when the intended
+  target is quasi-static response; benefit is untested. Establish a task-specific
+  criterion from sustained load loss and, where available, STATUS/connectivity;
+  freeze TRAIN-calibrated thresholds before comparison. Preserve the fracture
+  drop, event frame, observed STATUS labels and original time positions. Use
+  explicit masks with finite tensor placeholders; distinguish post-failure
+  targets from missing solver output. Average valid points per specimen before
+  averaging the batch. Keep the scalar work-of-fracture cutoff a separate
+  decision. Compare identical splits and common evaluation windows, reporting
+  retained coverage, peak, onset, load drop and pre-failure curve/field errors.
+  This records a later ablation only; no implementation, data filtering, winner
+  change or HPC submission is authorised by this note.
 
 - [x] Submit isolated follow-ups from8ca82d5: CNN confirmation/depth (ten),
   FT spatial balance (five), STATUS balance/UT confirmation (six). CNN/spatial
