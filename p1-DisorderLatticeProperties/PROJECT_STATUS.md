@@ -55,6 +55,13 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   All 8,004 ordered and disordered pairs pass physical-joint matching.
   Of 26 legacy C(T) exclusions, 19 yield KJ on native replay, six have
   negative signed plastic work and one has earlier damage.
+  The complete staged test passes 83 matched pairs (166 histories), all
+  nine exact hexagonal UAT fallbacks and byte-identical interruption
+  recovery. It gives 83 UAT stiffnesses, 82 ductility values, 66 UAT
+  work values and 74 C(T) toughness values. Before the full replay,
+  replace the bounded extraction selection with the verified cohort
+  manifest and add transient-read recovery. Final P1 figures must use
+  native MPa√m values without the legacy second conversion.
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
   [Periodic UAT gauge check](Z:/p1/sims/Ti/Validation/audit/controls/periodic-uat-body-histories/README.md)
   Full population integration remains open. The approved Mohr–B21 comparison

@@ -60,6 +60,9 @@ instructions. Refresh them before the final review.
   qualification, C(T) native preflight and read-cache directory under
   `C:/temp/p1-disorder-conversion`. Preserve the verified cohort manifest
   and source provenance used by the population replay before cleanup.
+  The same staging root contains the full-batch extraction and calculation
+  receipts, verification scripts and corruption-test scratch. Keep the
+  verified batch until the production replacement has passed review.
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
 - [ ] Reconcile Excel values, formulas, audit additions and chart links with the
   accepted results. Retain the original literature digitisation. Remove redundant

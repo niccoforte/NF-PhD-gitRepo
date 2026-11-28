@@ -91,9 +91,9 @@ This replaces accumulated superseded proposals; it is the single task register.
   pairs and four periodic pairs have matching source joint geometry.
   Of 26 legacy-excluded C(T) cases, 19 yield KJ, six retain negative signed
   plastic work and one shows earlier damage.
-- [ ] Transfer native-event and censoring rules to the staged population
-  entry point. Verify INP/ODB mesh identity, time support and metric
-  eligibility per record. Preserve the accepted P1-to-P2 data contract.
+- [x] Transfer native-event and censoring rules to the staged batch and
+  verify INP/ODB mesh identity, time support and metric eligibility on
+  166 records. Preserve the accepted P1-to-P2 data contract.
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
 - [ ] Once all checks and population values are final, SimCheck passes the
   manuscript work to Corrections. Update the methods reference and relevant
@@ -277,10 +277,12 @@ This replaces accumulated superseded proposals; it is the single task register.
   The strip's force imbalance and local-field mismatch leave C(T) transfer
   unresolved. The separate hexagonal work-partition qualification stays open.
   [Scope and limitations](Z:/p1/sims/Ti/Validation/audit/fcc-calibration/eta-verification/supervisor-20261123/report.md)
-- [ ] Wire the verified native paths into one restartable, staged population
-  replay. Check per-metric status and source-bound gauge provenance on a
-  small dry run. Replace the obsolete entry points when the new outputs
-  pass comparison, keeping the live P2 inputs isolated from the replay.
+- [x] Run the restartable staged replay through 83 UAT/C(T) pairs. Verify
+  byte-identical receipts, independent per-metric eligibility, all nine
+  exact elastic fallbacks and prior numerical comparisons.
+- [ ] Use the verified full cohort manifest in the extraction entry point.
+  Pin the batch dependencies and record bounded retries for transient reads.
+  Keep the test and population outputs separate from the live P2 inputs.
 
 ## Convergence and remaining validation
 
@@ -379,7 +381,9 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [ ] Recalculate originalIDs1-1000 per topology/design with exact UT/FT pairing,
   periodicID0 separate. Verify inclusion after stiffness repair; no row imputation.
 - [ ] Replace Excel/notebook values, population tables/statistics and figures
-  together after acceptance; remove obsolete calculation cells/audit variants.
+  together after acceptance. Use native MPa√m in the P1 figure reader and
+  preserve each metric's eligible population. Remove obsolete calculation
+  cells and audit variants.
 
 ## Manuscript integration
 
