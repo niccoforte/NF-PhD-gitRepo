@@ -58,10 +58,13 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   The complete staged test passes 83 matched pairs (166 histories), all
   nine exact hexagonal UAT fallbacks and byte-identical interruption
   recovery. It gives 83 UAT stiffnesses, 82 ductility values, 66 UAT
-  work values and 74 C(T) toughness values. Before the full replay,
-  replace the bounded extraction selection with the verified cohort
-  manifest and add transient-read recovery. Final P1 figures must use
-  native MPa√m values without the legacy second conversion.
+  work values and 74 C(T) toughness values. The full 16,008-task replay is
+  running from the verified cohort manifest with pinned dependencies,
+  bounded read retries and per-case checkpoints. The primary UAT work
+  threshold is 1%. The export records the 2.5% comparison separately.
+  The native P1 figure reader preserves toughness in MPa√m and uses
+  separate eligible counts for ductility and toughness.
+  [Population replay](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
   [Periodic UAT gauge check](Z:/p1/sims/Ti/Validation/audit/controls/periodic-uat-body-histories/README.md)
   Full population integration remains open. The approved Mohr–B21 comparison

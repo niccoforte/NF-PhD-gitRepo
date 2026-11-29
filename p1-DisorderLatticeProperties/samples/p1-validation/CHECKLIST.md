@@ -280,9 +280,10 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [x] Run the restartable staged replay through 83 UAT/C(T) pairs. Verify
   byte-identical receipts, independent per-metric eligibility, all nine
   exact elastic fallbacks and prior numerical comparisons.
-- [ ] Use the verified full cohort manifest in the extraction entry point.
+- [x] Use the verified full cohort manifest in the extraction entry point.
   Pin the batch dependencies and record bounded retries for transient reads.
   Keep the test and population outputs separate from the live P2 inputs.
+  [Population replay](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
 
 ## Convergence and remaining validation
 
@@ -380,9 +381,11 @@ This replaces accumulated superseded proposals; it is the single task register.
   and truncation tests before changing ML targets or an existing model winner.
 - [ ] Recalculate originalIDs1-1000 per topology/design with exact UT/FT pairing,
   periodicID0 separate. Verify inclusion after stiffness repair; no row imputation.
+- [x] Verify that the P1 figure reader uses native MPa√m values directly
+  and retains ductility when a paired toughness value is unavailable.
 - [ ] Replace Excel/notebook values, population tables/statistics and figures
-  together after acceptance. Use native MPa√m in the P1 figure reader and
-  preserve each metric's eligible population. Remove obsolete calculation
+  together after acceptance. Preserve each metric's eligible population.
+  Remove obsolete calculation
   cells and audit variants.
 
 ## Manuscript integration

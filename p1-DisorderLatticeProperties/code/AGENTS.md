@@ -101,10 +101,10 @@ P1 mechanics/validation notebooks. Read called `resources/` helpers before edits
 - Active lattice names include `FCC`, `tri`, `kagome`, and `hex`; older helpers also know about `square` and `45square`.
 - Detailed transfer names, processed schemas, sample alignment, field metadata, and downstream consumers are maintained in the `review-p1-p2-data-contract` skill reference. Use it whenever those boundaries change.
 
-- `validation_property_figures.py` owns the three production-style property
-  figures under Ti Validation/audit/property-figures. Their captions/metadata
-  retain calculation status and the length-scaled Hsieh reference. Original
-  IDs 1-1000 supply spread; ID0 is separate. Recalculation still precedes paper use.
+- `validation_property_figures.py --population-csv` reads native MPa√m and
+  selects each metric independently. Use a new output folder. Ordinal ID0
+  supplies the periodic reference and IDs1–1000 supply the disorder ranges.
+  Historical figures retain the legacy-input conversion and source metadata.
 - Square/45square is retired from active Ortega validation: out-of-domain chi.
   `validation_orthotropic.py` retains rejection evidence; no plot CLI. ValConvPlots
   calls `validation_elastic_calibration.py --plot-verification`: published FEM

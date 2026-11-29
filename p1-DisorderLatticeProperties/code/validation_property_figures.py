@@ -1,6 +1,6 @@
 """Reproducible material-property figures with source and calculation provenance.
 
-Read current saved properties for original IDs1-1000 and the ordered reference.
+Read native replay properties or the archived figure's historical sources.
 Calculation readiness is recorded in metadata/captions; plot styling is separate.
 No source data, processing defaults, validation plots or manuscript is changed.
 """
@@ -89,6 +89,56 @@ def property_records(data_root, sources):
     return points, summaries, periodic
 
 
+def native_property_records(path, sources):
+    """Select each plotted metric independently from the native property table."""
+    frame = read_frame(path, "native_Paper_1_population_properties", sources)
+    identity = ["topology", "design", "id", "test"]
+    required = {*identity, "status", "UAT_ductility_strain", "KJ_MPa_sqrt_m"}
+    if not required <= set(frame):
+        raise ValueError("Native property table does not declare the expected units")
+    ids = pd.to_numeric(frame["id"], errors="raise").to_numpy(float)
+    if (not np.isfinite(ids).all() or not np.equal(ids, np.floor(ids)).all()
+            or frame.duplicated(identity).any()
+            or set(frame["topology"]) != set(TOPOLOGIES)
+            or not frame["design"].isin(("periodic", "full", "mechanism")).all()
+            or not frame["test"].isin(("UT", "FT")).all()
+            or not np.array_equal(ids == 0, frame["design"].eq("periodic").to_numpy())
+            or np.any((ids < 0) | (ids > 1000))):
+        raise ValueError("Invalid or duplicate native population identity")
+    source = sources[str(Path(path).resolve())]
+    points, summaries, periodic = [], [], {}
+    for mode, column, factor, unit in (("FT", "KJ_MPa_sqrt_m", 1., "MPa sqrt(m)"),
+                                       ("UT", "UAT_ductility_strain", 100., "%")):
+        group = frame.loc[frame["test"].eq(mode)].copy()
+        group["value"] = pd.to_numeric(group[column], errors="raise") * factor
+        if mode == "FT" and group.loc[~group["status"].eq("calculated"), "value"].notna().any():
+            raise ValueError("An ineligible C(T) record supplies total toughness")
+        for topology in TOPOLOGIES:
+            subset = group.loc[group["topology"].eq(topology)]
+            reference = subset.loc[subset["design"].eq("periodic"), "value"].to_numpy(float)
+            if len(reference) != 1 or not np.isfinite(reference[0]) or reference[0] <= 0:
+                raise ValueError("Expected a positive periodic value for " + str((topology, mode)))
+            periodic[topology, mode] = float(reference[0])
+            for design, _, _, _ in DESIGNS:
+                population = subset.loc[subset["design"].eq(design)]
+                values = population["value"].to_numpy(float)
+                eligible = np.isfinite(values) & (values > 0.)
+                for row, value, plotted in zip(population.itertuples(index=False), values, eligible):
+                    points.append({"topology": topology, "mode": mode, "design": design,
+                                   "sim_id": int(row.id), "metric": column,
+                                   "value": float(value) if np.isfinite(value) else None,
+                                   "unit": unit, "plotted": bool(plotted), "status": row.status,
+                                   "source": source["path"], "source_sha256": source["sha256"]})
+                summaries.append({"topology": topology, "mode": mode, "design": design, "unit": unit,
+                                  "expected_original_ids": 1000, "present_saved_ids": len(values),
+                                  "missing_saved_ids": 1000-len(values),
+                                  "finite_positive_values": int(eligible.sum()),
+                                  "nonfinite_saved_values": int((~np.isfinite(values)).sum()),
+                                  "nonpositive_saved_values": int((np.isfinite(values) & (values <= 0)).sum()),
+                                  "periodic_id0_value": float(reference[0]), **quantiles(values)})
+    return points, summaries, periodic
+
+
 def plot_ranges(ax, summaries, periodic, mode):
     from matplotlib.lines import Line2D
     for position, topology in enumerate(TOPOLOGIES):
@@ -137,6 +187,48 @@ def reference_records(root, sources):
 def save_figure(fig, output, name):
     for extension in ("png", "pdf", "svg"):
         fig.savefig(output / (name+"."+extension), dpi=250)
+
+
+def run_native(root, population_csv, output):
+    """Generate population range panels from the native results and reference."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.lines import Line2D
+
+    output = Path(output)
+    output.mkdir(parents=True, exist_ok=False)
+    sources = {}
+    points, summaries, periodic = native_property_records(population_csv, sources)
+    references = reference_records(Path(root), sources)
+    for mode, name, axis_label in (
+            ("FT", "ft-population", r"Initial fracture toughness, $K_{JIC}$ (MPa$\sqrt{\mathrm{m}}$)"),
+            ("UT", "uat-ductility", r"Ductility, $\mathcal{D}$ (%)")):
+        fig, ax = plt.subplots(figsize=(8.2, 4.9))
+        handles = plot_ranges(ax, summaries, periodic, mode)
+        ax.grid(False)
+        if mode == "FT":
+            for row in references:
+                ax.plot(TOPOLOGIES.index(row["topology"]), row["ordinate"], "^",
+                        ms=8, mfc="white", mec="#111111", mew=1.2, zorder=6)
+            low, high = ax.get_ylim()
+            ax.set_ylim(min(low, min(r["ordinate"] for r in references)),
+                        max(high, max(r["ordinate"] for r in references)))
+            handles.append(Line2D([], [], marker="^", mfc="white", color="#111111",
+                                  ls="none", label="Hsieh et al. (length-scaled)"))
+        ax.set_ylabel(axis_label)
+        fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(.5, .025),
+                   ncol=2, frameon=False)
+        fig.subplots_adjust(left=.115, right=.98, top=.91, bottom=.27)
+        save_figure(fig, output, name)
+        plt.close(fig)
+    for path, source in sources.items():
+        if hashlib.sha256(Path(path).read_bytes()).hexdigest() != source["sha256"]:
+            raise ValueError("A figure source changed during generation")
+    write_rows(output/"population-points.csv", points)
+    write_rows(output/"population-summary.csv", summaries)
+    write_rows(output/"hsieh-reference-points.csv", references)
+    return {"sources": list(sources.values())}
 
 
 def run(root, data_root, output):
@@ -315,6 +407,14 @@ if __name__ == "__main__":
     parser.add_argument("--root", type=Path, default=Path("Z:/p1/sims/Ti/Validation"))
     parser.add_argument("--data-root", type=Path, default=Path("Z:/p1/data/Ti"))
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--population-csv", type=Path, help="Native Paper 1 property table")
     args = parser.parse_args()
-    result = run(args.root, args.data_root, args.out or args.root / "audit/property-figures")
-    print("Wrote 3 material-property figures from {} source files.".format(len(result["sources"])))
+    if args.population_csv is not None:
+        if args.out is None:
+            parser.error("--population-csv requires a new --out directory")
+        result = run_native(args.root, args.population_csv, args.out)
+        count = 2
+    else:
+        result = run(args.root, args.data_root, args.out or args.root / "audit/property-figures")
+        count = 3
+    print("Wrote {} material-property figures from {} source files.".format(count, len(result["sources"])))
