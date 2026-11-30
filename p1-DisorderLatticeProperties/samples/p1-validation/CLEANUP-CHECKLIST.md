@@ -76,6 +76,12 @@ instructions. Refresh them before the final review.
   needed to regenerate the accepted export. Reconcile these before retiring
   the preliminary export, read caches, and earlier checkpoint copies.
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
+- [ ] Reconcile the separate FCC extension run before retiring staging files.
+  Keep its exact cohort, pinned recipe, source checks and accepted combined
+  property release. Review the scripts, pilot, caches and logs in
+  `C:/temp/p1-fcc-extension` and the audit checkpoint folders after
+  verification. Keep the original Paper 1 FCC receipts in their own audit.
+  [FCC extension](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/README.md)
 - [ ] Reconcile Excel values, formulas, audit additions and chart links with the
   accepted results. Retain the original literature digitisation. Remove redundant
   audit sheets and backups only after verified recovery and manuscript integration.

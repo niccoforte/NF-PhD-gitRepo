@@ -124,8 +124,13 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   additional window-sensitive curves. The broader inventory confirms 16,000
   paired archive IDs before separate frequency runs, including 9,000 full and
   1,000 mechanism-based FCC specimens. Paper 1 selects FCC simulation IDs
-  through 1000, with at most 1,000 UAT/C(T) pairs (2,000 analyses). FCC IDs
-  above 1000 are for the Paper 2 ML training data. The FCC notch cut retains the same
+  through 1000 in each disorder family. FCC IDs above 1000 are outside
+  Paper 1. A separate full FCC replay started on 30 November for 8,000
+  additional full-disorder pairs, with the verified original calculation
+  recipe. Its complete view will reuse the prior 2,001 FCC pairs and leave
+  the live Paper 2 properties unchanged pending integration.
+  [FCC extension status](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/README.md)
+  The FCC notch cut retains the same
   physical joints and struts under the verified perturbation bound. Both
   the legacy method and the production pilot use nominal a₀ = 80 mm. The Al
   UAT overlay uses the author-agreed nominal gauge (176 mm, 414 mm²).
