@@ -63,10 +63,18 @@ instructions. Refresh them before the final review.
   The same staging root contains the full-batch extraction and calculation
   receipts, verification scripts and corruption-test scratch. Keep the
   verified batch until the production replacement has passed review.
-  The full population uses the same staging root for its three launch
+  The full population uses the same staging root for its launch and monitoring
   scripts, one-file ODB caches and the native figure-reader test.
   The full audit's `superseded-export-checkpoint` is an earlier generated
   reduction stopped to correct the UAT and C(T) stiffness column labels.
+  `before-same-slot-checkpoint` predates the documented native timestamp
+  reconciliation. The reader supervisor and restart logs document recovery
+  from memory pressure. The final export qualification script and
+  `population-replay-before-property-qualification` backup are in the same
+  staging root. Keep the final property table, recipe, native selection,
+  qualification receipt, and only the supporting receipts and scripts
+  needed to regenerate the accepted export. Reconcile these before retiring
+  the preliminary export, read caches, and earlier checkpoint copies.
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
 - [ ] Reconcile Excel values, formulas, audit additions and chart links with the
   accepted results. Retain the original literature digitisation. Remove redundant

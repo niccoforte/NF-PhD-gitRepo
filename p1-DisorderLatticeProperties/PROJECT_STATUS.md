@@ -14,7 +14,8 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   1964 qualified curve-work estimates and all9 preflagged source-exact elastic
   controls. The9 holdouts completed:6 within5%,3 differ6.4-7.5%. Flag membership
   was frozen before FE; the uniform fallback policy was chosen after review.
-  No additional hex stiffness runs are needed. The author approved the
+  No additional stiffness runs were used in the population replay. The
+  author approved the
   [fixed topology-by-test Butterworth schedule](FILTERING.md). Its machine-readable
   values live in [the cutoff registry](code/response_filter_cutoffs.json).
   Qualification covers the screened 10 mm / 20% populations and records the
@@ -58,12 +59,18 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   The complete staged test passes 83 matched pairs (166 histories), all
   nine exact hexagonal UAT fallbacks and byte-identical interruption
   recovery. It gives 83 UAT stiffnesses, 82 ductility values, 66 UAT
-  work values and 74 C(T) toughness values. The full 16,008-task replay is
-  running from the verified cohort manifest with pinned dependencies,
-  bounded read retries and per-case checkpoints. The primary UAT work
-  threshold is 1%. The export records the 2.5% comparison separately.
-  The native P1 figure reader preserves toughness in MPa√m and uses
-  separate eligible counts for ductility and toughness.
+  work values and 74 C(T) toughness values. The full replay finished on
+  29 November 2026 with 16,008 test records across 8,004 matched pairs and
+  zero unrecovered archive or processing errors. All UAT stiffness and
+  strength values are available. The replay qualifies 7,974 ductility,
+  7,096 primary UAT work, 7,871 elastic C(T) toughness and 7,296 total C(T)
+  toughness values. Total toughness is withheld for 538 cases with signed
+  negative work, 37 with an intact endpoint that precedes the compliance
+  fit, and 133 with earlier recorded damage. Negative-work and compliance
+  exclusions are all hexagonal. The 2.5% work comparison qualifies 7,481
+  cases, while 1% remains primary. The native figure reader uses MPa√m
+  directly and computes eligible counts per metric.
+  [Population report](Z:/p1/sims/Ti/Validation/audit/production/population-replay/report.md)
   [Population replay](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
   [Periodic UAT gauge check](Z:/p1/sims/Ti/Validation/audit/controls/periodic-uat-body-histories/README.md)

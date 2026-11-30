@@ -280,10 +280,20 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [x] Run the restartable staged replay through 83 UAT/C(T) pairs. Verify
   byte-identical receipts, independent per-metric eligibility, all nine
   exact elastic fallbacks and prior numerical comparisons.
-- [x] Use the verified full cohort manifest in the extraction entry point.
-  Pin the batch dependencies and record bounded retries for transient reads.
-  Keep the test and population outputs separate from the live P2 inputs.
-  [Population replay](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
+- [x] Recalculate all 8,004 verified UAT/C(T) pairs from the native archives.
+  Verify the pinned recipe, exact case IDs, stored units, energy partition,
+  independent eligibility and coverage. Report signed-negative work,
+  earlier damage, unqualified compliance and the 1% versus 2.5% UAT work
+  sensitivity. Retain valid elastic results separately. The deliverables
+  are staged for review before replacing legacy Paper 1 values.
+  [Population report](Z:/p1/sims/Ti/Validation/audit/production/population-replay/report.md)
+  [Replay recipe and provenance](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
+- [ ] Review the full-population hexagonal coverage and fit sensitivities
+  before accepting paper distributions. Total toughness coverage is 697/1,000
+  in full disorder and 727/1,000 in mechanism-based disorder. Report these
+  denominators and the comparison with the withheld cases. The agreed
+  production method and selection stay fixed for this table.
+  [Numerical results](Z:/p1/sims/Ti/Validation/audit/production/population-replay/analytics.json)
 
 ## Convergence and remaining validation
 
