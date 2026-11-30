@@ -125,11 +125,15 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   paired archive IDs before separate frequency runs, including 9,000 full and
   1,000 mechanism-based FCC specimens. Paper 1 selects FCC simulation IDs
   through 1000 in each disorder family. FCC IDs above 1000 are outside
-  Paper 1. A separate full FCC replay started on 30 November for 8,000
-  additional full-disorder pairs, with the verified original calculation
-  recipe. Its complete view will reuse the prior 2,001 FCC pairs and leave
-  the live Paper 2 properties unchanged pending integration.
-  [FCC extension status](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/README.md)
+  Paper 1. The separate FCC replay finished and verified 10,001 pairs and
+  20,002 records on 30 November. It preserves the 4,002 existing FCC records
+  and adds 16,000 records. Of 23 total C(T) exclusions, 22 are new. All have
+  earlier recorded damage. The full-disorder median KJ falls from 31.394
+  to 30.770 MPa√m beyond ID 1000. The section and matched-endpoint audit is
+  recorded in the handoff review. The combined FCC properties are staged
+  separately from the live Paper 2 inputs.
+  [FCC extension report](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/report.md)
+  [Author handoff review](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
   The FCC notch cut retains the same
   physical joints and struts under the verified perturbation bound. Both
   the legacy method and the production pilot use nominal a₀ = 80 mm. The Al

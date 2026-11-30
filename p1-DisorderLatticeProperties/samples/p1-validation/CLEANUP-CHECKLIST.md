@@ -81,6 +81,12 @@ instructions. Refresh them before the final review.
   property release. Review the scripts, pilot, caches and logs in
   `C:/temp/p1-fcc-extension` and the audit checkpoint folders after
   verification. Keep the original Paper 1 FCC receipts in their own audit.
+  The final release and its source/product hashes are verified. The
+  `C:/temp/p1-disorder-conversion/closeout-figure-check-20261130` renders
+  are checks of the native figure reader. Review them for retirement
+  after the combined Results figures are approved. Keep the manuscript
+  candidate results linked to the staged `check_manuscript_results.py`
+  and review the separate FCC section-check scratch after sign-off.
   [FCC extension](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/README.md)
 - [ ] Reconcile Excel values, formulas, audit additions and chart links with the
   accepted results. Retain the original literature digitisation. Remove redundant

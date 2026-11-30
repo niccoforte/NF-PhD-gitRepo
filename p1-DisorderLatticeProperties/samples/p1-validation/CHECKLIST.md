@@ -1,7 +1,7 @@
 # SimCheck task checklist
 
 Unique checklist for chat01a1782e-8158-7792-90e7-6fd570dd3155.
-Updated 25 November 2026. [Current evidence and figures](README.md).
+Updated 30 November 2026. [Current evidence and figures](README.md).
 This replaces accumulated superseded proposals; it is the single task register.
 
 ## Accepted scope and decisions
@@ -119,9 +119,10 @@ This replaces accumulated superseded proposals; it is the single task register.
   mechanism 336 gives -32,799 Nmm with curve stiffness and -27,308 Nmm
   with a source-exact 1 N control. Withhold total J/KJ and retain elastic K.
   [Compliance diagnostic](Z:/p1/sims/Ti/Validation/audit/production/hex-ct336/diagnostic-result.json)
-- [ ] Carry the negative-work and unresolved-event exclusions through
-  convergence and population processing. Keep valid properties from a
-  partly supported run. A recovered-work estimate uses a different partition.
+- [x] Carry the negative-work and unresolved-event exclusions through
+  convergence and the population release. Retain valid measured properties
+  from partly supported runs. Preserve the stated basis of the reviewed
+  convergence exceptions and Hsieh display points in the source recipes.
 - [x] Reopen the two withheld C(T) archives. Triangular full 661 damages in
   compression away from the notch before the 50–55 ms notch bracket.
   Hexagonal mechanism 336 still gives negative signed work at a valid
@@ -163,8 +164,10 @@ This replaces accumulated superseded proposals; it is the single task register.
   below 0.5% in the seven-case pilot. Field reconstruction remains explicit
   for later strain and work measurements.
   [Gauge evidence](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md#uat-body-gauge)
-- [ ] Recompute saved property columns and audit restored UT/FT pair membership
-  during the agreed population pass. No Props/MLdata rewrite has been performed.
+- [ ] Promote the staged Paper 1 property columns and update the active
+  workbook and notebook consumers after approval. Verified archive pairing
+  and metric eligibility are already in the completed native release.
+  Preserve the distinct Paper 2 ML inputs.
 - [x] Qualify reusable-history C(T) k0 using the same initial-work rule and11
   exact-source1N controls. No blanket disordered-compliance simulation programme.
 - [x] Measure the four ordered 10 mm/20% conversion references in the
@@ -288,12 +291,24 @@ This replaces accumulated superseded proposals; it is the single task register.
   are staged for review before replacing legacy Paper 1 values.
   [Population report](Z:/p1/sims/Ti/Validation/audit/production/population-replay/report.md)
   [Replay recipe and provenance](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
-- [ ] Review the full-population hexagonal coverage and fit sensitivities
-  before accepting paper distributions. Total toughness coverage is 697/1,000
-  in full disorder and 727/1,000 in mechanism-based disorder. Report these
-  denominators and the comparison with the withheld cases. The agreed
-  production method and selection stay fixed for this table.
+- [x] Review the full-population hexagonal coverage and fit sensitivities.
+  Total toughness coverage is 697/1,000 in full disorder and 727/1,000 in
+  mechanism-based disorder. Withheld cases have slightly higher median
+  elastic toughness in both groups. Report the denominators. Twenty-five
+  window-sensitive mechanism cases retain the chosen curve stiffness
+  estimator and explicit flags. The largest window spread is 6.25%.
   [Numerical results](Z:/p1/sims/Ti/Validation/audit/production/population-replay/analytics.json)
+- [x] Verify the full FCC extension independently of Paper 1. The 10,001-pair
+  release has 9,978 total toughness values and 23 earlier-damage exclusions.
+  Retain cohort membership for the documented section difference.
+  [FCC report](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/report.md)
+- [x] Calculate and verify the candidate Tables 3–5 and reselected specimen
+  IDs from the native property release and verified initiation openings.
+  [Candidate manuscript results](Z:/p1/sims/Ti/Validation/audit/production/manuscript-candidate-results.json)
+- [ ] Verify the selected manuscript curve and contour observations in their
+  original histories and review the combined Results layouts before
+  promotion. Obtain the author's approval for the Corrections handoff.
+  [Handoff review](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
 
 ## Convergence and remaining validation
 
@@ -389,8 +404,9 @@ This replaces accumulated superseded proposals; it is the single task register.
   invented failure indices. Keep metric-specific validity without losing useful
   remaining properties. Compare qualified denoising under matched folds/seeds
   and truncation tests before changing ML targets or an existing model winner.
-- [ ] Recalculate originalIDs1-1000 per topology/design with exact UT/FT pairing,
-  periodicID0 separate. Verify inclusion after stiffness repair; no row imputation.
+- [x] Recalculate original IDs 1–1000 per topology and design, with exact
+  UT/FT pairing and separate periodic ID 0. The native Paper 1 table
+  includes the stiffness repair and retains independent property eligibility.
 - [x] Verify that the P1 figure reader uses native MPa√m values directly
   and retains ductility when a paired toughness value is unavailable.
 - [ ] Replace Excel/notebook values, population tables/statistics and figures
