@@ -305,10 +305,13 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [x] Calculate and verify the candidate Tables 3–5 and reselected specimen
   IDs from the native property release and verified initiation openings.
   [Candidate manuscript results](Z:/p1/sims/Ti/Validation/audit/production/manuscript-candidate-results.json)
-- [ ] Verify the selected manuscript curve and contour observations in their
-  original histories and review the combined Results layouts before
-  promotion. Obtain the author's approval for the Corrections handoff.
-  [Handoff review](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
+- [x] Check the selected response curves and 24 source contour frames.
+  Review the combined Results panels, equations and numerical replacements
+  and assemble the author-review package.
+  [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
+- [ ] Obtain the author's approval of the review package before handing
+  the manuscript changes to Corrections.
+  [Handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
 
 ## Convergence and remaining validation
 

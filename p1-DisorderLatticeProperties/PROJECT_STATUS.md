@@ -133,7 +133,11 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   recorded in the handoff review. The combined FCC properties are staged
   separately from the live Paper 2 inputs.
   [FCC extension report](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/report.md)
-  [Author handoff review](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
+  The author review now includes verified Tables 3–5, 38 response curves,
+  24 exact contour source frames and the figures and equations planned for
+  the final manuscript pass. The manuscript handoff awaits approval.
+  [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
+  [Author handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
   The FCC notch cut retains the same
   physical joints and struts under the verified perturbation bound. Both
   the legacy method and the production pilot use nominal a₀ = 80 mm. The Al

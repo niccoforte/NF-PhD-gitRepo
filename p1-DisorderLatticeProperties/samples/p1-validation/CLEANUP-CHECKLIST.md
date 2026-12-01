@@ -88,6 +88,12 @@ instructions. Refresh them before the final review.
   candidate results linked to the staged `check_manuscript_results.py`
   and review the separate FCC section-check scratch after sign-off.
   [FCC extension](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/README.md)
+- [ ] Review the task-owned C:/temp/p1-production-review directory after
+  the author review. Retain the approved curve and contour sources, selected
+  frame receipts and the numerical reproduction scripts needed for the final
+  handoff. Review duplicate image formats, intermediate displays, extraction
+  scratch and page renders for retirement after integration.
+  [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
 - [ ] Reconcile Excel values, formulas, audit additions and chart links with the
   accepted results. Retain the original literature digitisation. Remove redundant
   audit sheets and backups only after verified recovery and manuscript integration.
