@@ -309,8 +309,12 @@ This replaces accumulated superseded proposals; it is the single task register.
   Review the combined Results panels, equations and numerical replacements
   and assemble the author-review package.
   [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
-- [ ] Obtain the author's approval of the review package before handing
-  the manuscript changes to Corrections.
+- [x] Revise the review using 2.5% tensile work and the verified equal-weight
+  ductility/toughness Pareto sets. Use the shared UAT contour slot within
+  each topology and the C(T) field before first observed deletion.
+- [ ] Set numerical selection floors when available and confirm the selected
+  pairs. Obtain author approval before handing the manuscript changes to
+  Corrections.
   [Handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
 
 ## Convergence and remaining validation
@@ -403,7 +407,8 @@ This replaces accumulated superseded proposals; it is the single task register.
   derivatives/areas/metrics. Use per-specimen valid mean then specimen mean,
   preventing automatic count-based downweighting of short histories. Missing
   targets do not enter scaling/loss; masks do not leak future response to inputs.
-- [ ] Preserve25%ductility/1%work thresholds; non-crossings stay censored, not
+- [ ] Retain the approved ductility/work definitions for the relevant release.
+  Paper 1 uses 25% ductility and 2.5% work. Non-crossings stay censored, not
   invented failure indices. Keep metric-specific validity without losing useful
   remaining properties. Compare qualified denoising under matched folds/seeds
   and truncation tests before changing ML targets or an existing model winner.

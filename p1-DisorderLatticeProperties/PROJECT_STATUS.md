@@ -63,12 +63,12 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   29 November 2026 with 16,008 test records across 8,004 matched pairs and
   zero unrecovered archive or processing errors. All UAT stiffness and
   strength values are available. The replay qualifies 7,974 ductility,
-  7,096 primary UAT work, 7,871 elastic C(T) toughness and 7,296 total C(T)
+  7,096 UAT work values at 1%, 7,871 elastic C(T) toughness and 7,296 total C(T)
   toughness values. Total toughness is withheld for 538 cases with signed
   negative work, 37 with an intact endpoint that precedes the compliance
   fit, and 133 with earlier recorded damage. Negative-work and compliance
-  exclusions are all hexagonal. The 2.5% work comparison qualifies 7,481
-  cases, while 1% remains primary. The native figure reader uses MPa√m
+  exclusions are all hexagonal. The author selected the 2.5% work definition
+  for Paper 1, with 7,481 qualifying values. The frozen export retains both. The native figure reader uses MPa√m
   directly and computes eligible counts per metric.
   [Population report](Z:/p1/sims/Ti/Validation/audit/production/population-replay/report.md)
   [Population replay](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
@@ -133,9 +133,11 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   recorded in the handoff review. The combined FCC properties are staged
   separately from the live Paper 2 inputs.
   [FCC extension report](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/report.md)
-  The author review now includes verified Tables 3–5, 38 response curves,
-  24 exact contour source frames and the figures and equations planned for
-  the final manuscript pass. The manuscript handoff awaits approval.
+  The revised author review uses 2.5% tensile work, and equal-weight
+  ductility/toughness Pareto sets and representatives. Strength, stiffness
+  and characteristic-length floors are pending. It includes source-verified
+  response curves and 24 updated contour frames. The manuscript handoff
+  awaits approval.
   [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
   [Author handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
   The FCC notch cut retains the same
