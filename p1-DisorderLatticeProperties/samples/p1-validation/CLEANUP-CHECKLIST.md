@@ -88,6 +88,11 @@ instructions. Refresh them before the final review.
   candidate results linked to the staged `check_manuscript_results.py`
   and review the separate FCC section-check scratch after sign-off.
   [FCC extension](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/README.md)
+- [ ] Preserve the Paper 1 deletion replay in `C:/temp/p1-deletion-replay`
+  and the extended FCC job in `C:/temp/fcc-extension-deletion-replay`. The
+  property tables, recipes, case receipts, accepted selection and figure
+  receipts remain needed through release verification. Reconcile those paths
+  to the approved release before reviewing any scratch for removal.
 - [ ] Review the task-owned C:/temp/p1-production-review directory after
   the author review. Retain the approved curve and contour sources, selected
   frame receipts and the numerical reproduction scripts needed for the final

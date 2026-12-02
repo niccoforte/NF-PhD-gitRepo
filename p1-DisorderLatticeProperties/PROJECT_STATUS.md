@@ -133,11 +133,22 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   recorded in the handoff review. The combined FCC properties are staged
   separately from the live Paper 2 inputs.
   [FCC extension report](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/report.md)
-  The revised author review uses 2.5% tensile work, and equal-weight
-  ductility/toughness Pareto sets and representatives. Strength, stiffness
-  and characteristic-length floors are pending. It includes source-verified
-  response curves and 24 updated contour frames. The manuscript handoff
-  awaits approval.
+  The Paper 1 review candidate replays all 8,004 C(T) histories at the
+  sample immediately before first observed crack-tip element deletion
+  and qualifies 7,812 total toughness values. UAT properties retain the
+  same histories and 2.5% work endpoint. The Pareto screen retains 90% of
+  each disorder cohort's peak measured UAT strength and stiffness and 90%
+  of periodic fracto-cohesive length. The objectives have equal weight.
+  All eight cohorts qualify. The author approved retention of the 95 cases
+  with unresolved 5 ms precedence, with their existing flags, and the
+  existing Hsieh and convergence figures. The handoff record documents
+  the paired ASTM–Ortega check and the Table 1 prefactor comparison, with
+  the equation in the main Methods. Table 1 includes the approved matched
+  20%, 25% and 30% FCC fit (d = 0.995, D_H = 0.411). The completed
+  closeout audit reconciles the older strain-branch entries, the final
+  modulus sensitivity and the figure/source pointers. The Corrections
+  handoff awaits author approval. Preserve the working data and figure
+  receipts through integration and release verification.
   [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
   [Author handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
   The FCC notch cut retains the same

@@ -12,8 +12,12 @@ P1 mechanics/validation notebooks. Read called `resources/` helpers before edits
 - `SIMresults.ipynb`: local/transfer CSV mechanics inspection.
 - `StiffnessMatrix.ipynb`: analytical/FE tensors, symmetry/effective properties.
 - `ContinuumPlots.ipynb`/`ValConvPlots.ipynb`: fields, validation and mesh/PSC plots.
+- Order topology panels and categorical axes from left to right by increasing
+  structural determinacy: Hexagonal, Kagome, Triangular, FCC.
 - Continuum principal plots show both eigenvalues of reconstructed Green-Lagrange
-  strain with x/y coordinates and a shared signed scale. Confirm saved sample/frame
+  strain with x/y coordinates and a shared signed scale. Use the area-weighted
+  continuum fill in `continuum_plotting.py` on the reconstructed connectivity; it
+  affects display only. Confirm saved sample/frame
   provenance before exporting an initiation figure; the colour cap is not a
   beam-section damage threshold. Keep historical manuscript assets until matched.
 - Native history/failure audit helpers preserve original ODBs, timestamps,

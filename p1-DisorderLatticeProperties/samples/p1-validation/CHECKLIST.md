@@ -1,7 +1,7 @@
 # SimCheck task checklist
 
 Unique checklist for chat01a1782e-8158-7792-90e7-6fd570dd3155.
-Updated 30 November 2026. [Current evidence and figures](README.md).
+Updated 2 December 2026. [Current evidence and figures](README.md).
 This replaces accumulated superseded proposals; it is the single task register.
 
 ## Accepted scope and decisions
@@ -119,15 +119,17 @@ This replaces accumulated superseded proposals; it is the single task register.
   mechanism 336 gives -32,799 Nmm with curve stiffness and -27,308 Nmm
   with a source-exact 1 N control. Withhold total J/KJ and retain elastic K.
   [Compliance diagnostic](Z:/p1/sims/Ti/Validation/audit/production/hex-ct336/diagnostic-result.json)
-- [x] Carry the negative-work and unresolved-event exclusions through
-  convergence and the population release. Retain valid measured properties
+- [x] Carry the negative-work and unresolved-event exclusions through the
+  strain-bracket convergence and earlier population release. Retain valid measured properties
   from partly supported runs. Preserve the stated basis of the reviewed
   convergence exceptions and Hsieh display points in the source recipes.
-- [x] Reopen the two withheld C(T) archives. Triangular full 661 damages in
-  compression away from the notch before the 50–55 ms notch bracket.
-  Hexagonal mechanism 336 still gives negative signed work at a valid
-  20–25 ms notch bracket. Exclude both C(T) toughness values while retaining
-  eligible UAT responses. [Case dispositions](Z:/p1/sims/Ti/Validation/audit/production/pilot-exception-disposition.json)
+- [x] Resolve the two historical strain-bracket C(T) exclusions. The pilot
+  found earlier compression damage for triangular full 661 and negative
+  signed work for hexagonal mechanism 336. The final monitored-deletion
+  replay qualifies both (49.063 and 21.398 MPa√m). Hexagonal full 290 is
+  the sole current negative-area case and retains elastic toughness.
+  [Historical dispositions](Z:/p1/sims/Ti/Validation/audit/production/pilot-exception-disposition.json)
+  · [Current properties](C:/temp/p1-deletion-replay/results/properties.csv)
 - [x] Compare Mohr and Abaqus B21 on matched mapped-material periodic patches.
   Young's modulus differs by less than 0.5% for triangular, kagome and FCC.
   Axial-affine hexagonal overpredicts by a factor of 6.33.
@@ -232,7 +234,7 @@ This replaces accumulated superseded proposals; it is the single task register.
   With Ortega and fixed eta 1.871, matched-ring equivalent K differences are
   +0.23%, −0.72%, and −1.34% at nx20/30/40. The wider ring sensitivity makes
   the larger sizes diagnostic. Raw histories and alternate elastic subtraction
-  give different trends. Direct load-fit convergence remains unmeasured.
+  give different trends. The later direct load fits are recorded below.
   [FCC size evidence](Z:/p1/sims/Ti/Validation/audit/fcc-calibration/eta-verification/approved-cutoff-check.json)
 - [x] Complete bounded FCC same-interval total-J verification at the resolved
   initiation opening. Use independent potential-energy differences, prescribed
@@ -278,12 +280,12 @@ This replaces accumulated superseded proposals; it is the single task register.
   Representative disordered checks are needed for a population-wide claim.
   The potential-material fit and H190 strip bracket remain supporting checks.
   The strip's force imbalance and local-field mismatch leave C(T) transfer
-  unresolved. The separate hexagonal work-partition qualification stays open.
+  unresolved. An independent hexagonal plastic-factor fit remains unresolved. This limits the validation claim.
   [Scope and limitations](Z:/p1/sims/Ti/Validation/audit/fcc-calibration/eta-verification/supervisor-20261123/report.md)
 - [x] Run the restartable staged replay through 83 UAT/C(T) pairs. Verify
   byte-identical receipts, independent per-metric eligibility, all nine
   exact elastic fallbacks and prior numerical comparisons.
-- [x] Recalculate all 8,004 verified UAT/C(T) pairs from the native archives.
+- [x] Complete the original strain-bracket replay of all 8,004 verified UAT/C(T) pairs.
   Verify the pinned recipe, exact case IDs, stored units, energy partition,
   independent eligibility and coverage. Report signed-negative work,
   earlier damage, unqualified compliance and the 1% versus 2.5% UAT work
@@ -292,19 +294,20 @@ This replaces accumulated superseded proposals; it is the single task register.
   [Population report](Z:/p1/sims/Ti/Validation/audit/production/population-replay/report.md)
   [Replay recipe and provenance](Z:/p1/sims/Ti/Validation/audit/production/population-replay/README.md)
 - [x] Review the full-population hexagonal coverage and fit sensitivities.
-  Total toughness coverage is 697/1,000 in full disorder and 727/1,000 in
-  mechanism-based disorder. Withheld cases have slightly higher median
+  In the previous strain-bracket release, coverage was 697/1,000 for full
+  disorder and 727/1,000 for mechanism-based disorder. The deletion release
+  gives 863/1,000 and 983/1,000 respectively. Withheld cases have slightly higher median
   elastic toughness in both groups. Report the denominators. Twenty-five
   window-sensitive mechanism cases retain the chosen curve stiffness
   estimator and explicit flags. The largest window spread is 6.25%.
   [Numerical results](Z:/p1/sims/Ti/Validation/audit/production/population-replay/analytics.json)
-- [x] Verify the full FCC extension independently of Paper 1. The 10,001-pair
+- [x] Verify the earlier strain-bracket full FCC extension. That 10,001-pair
   release has 9,978 total toughness values and 23 earlier-damage exclusions.
   Retain cohort membership for the documented section difference.
   [FCC report](Z:/p1/sims/Ti/Validation/audit/production/fcc-population-replay/report.md)
-- [x] Calculate and verify the candidate Tables 3–5 and reselected specimen
-  IDs from the native property release and verified initiation openings.
-  [Candidate manuscript results](Z:/p1/sims/Ti/Validation/audit/production/manuscript-candidate-results.json)
+- [x] Calculate and verify the earlier candidate Tables 3–5 from the
+  strain-bracket release. These were superseded by the deletion-based values.
+  [Historical manuscript results](Z:/p1/sims/Ti/Validation/audit/production/manuscript-candidate-results.json)
 - [x] Check the selected response curves and 24 source contour frames.
   Review the combined Results panels, equations and numerical replacements
   and assemble the author-review package.
@@ -312,9 +315,68 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [x] Revise the review using 2.5% tensile work and the verified equal-weight
   ductility/toughness Pareto sets. Use the shared UAT contour slot within
   each topology and the C(T) field before first observed deletion.
-- [ ] Set numerical selection floors when available and confirm the selected
-  pairs. Obtain author approval before handing the manuscript changes to
-  Corrections.
+- [x] Recalculate Table 5 and Figures 10 and 14 under the final uniform
+  screen. Strength and UAT stiffness must each reach 90% of their own
+  cohort maximum. $L_F$ must reach 90% of the periodic parent. Eligible
+  pairs with both measured objectives receive equal weight on periodic-
+  normalised ductility and initiation toughness. There is no floor for
+  either objective. All eight groups qualify. Figure 10 marks the screened
+  Pareto front. [Verified selection](C:/temp/p1-deletion-replay/results/deletion-selection.json)
+- [x] Stage the UAT contours at the third saved post-peak field for hexagonal
+  and triangular, the fifth for kagome, and the seventh for FCC. Use the
+  filtered periodic stress peak and a shared output slot within each topology. Use the smooth display with the original cell connectivity.
+- [x] Process and verify all 8,004 Paper 1 C(T) records with the force and
+  opening observation immediately preceding the first recorded STATUS=0 in
+  the crack-tip monitor set. The replay yields 7,813 elastic toughness and
+  opening values and 7,812 total toughness values. Whole-model fields
+  can show earlier deletion and separately flag cases in which the order is
+  unresolved inside the field interval.
+  [Coverage and recipe](C:/temp/p1-deletion-replay/results/reduction-summary.json)
+- [x] Show the author the seven refreshed deletion-based exhibits. Figures
+  10 and 14 have since been updated to reflect the accepted Pareto screen.
+  [Figure receipt](C:/temp/p1-deletion-replay/figures/cohort-selection-figures-receipt.json)
+- [x] Verify the updated production-review PDF against the deletion replay,
+  including the FCC example, ordered and disorder summaries, independent
+  maxima, contour and response selections and $L_F$ results.
+- [ ] Complete the deletion-based C(T) replay for FCC full-disorder IDs
+  1001–9000. Reuse the 2,001 Paper 1 FCC pairs and verify the 10,001-pair
+  export before reconciling Paper 2 scalar consumers by identity, units,
+  label availability and the existing split.
+  [Run status](C:/temp/fcc-extension-deletion-replay/state.json)
+- [x] Reprocess the archived FCC 30% and 40% density cases. The matched
+  20–30% series gives exponent 0.995 and prefactor 0.411. The 40% case
+  used a 20% slower ramp and gives exponent 0.985 when added. The 16%
+  case is retained as an off-notch damage diagnostic.
+  [Five-density evidence](C:/temp/p1-deletion-replay/density-study/extended/extended-density-series.json)
+- [x] Retain all 95 qualifying cases with unresolved whole-model deletion
+  order, with flags preserved. The population statistics and full-disorder
+  hexagonal representative (ID 842) already use this treatment. Keep the
+  approved Hsieh and convergence figures on their documented endpoints.
+- [x] Compare $K_I$ and $K_{\mathrm{JIC}}$ from the ASTM and corrected Ortega
+  calibrations on 5,811 deletion-based triangular, kagome and hexagonal
+  records with fixed work, material and geometry inputs. The respective
+  differences are at most 0.808% and 0.783%. The review uses the numerical
+  ASTM limit for these three families.
+  [Comparison](C:/temp/p1-production-review/tables/deletion-checks.json)
+- [x] Record the superseded exploratory ordered 40-cell, 10 mm FCC fit at
+  16%, 20% and 25%, retained as audit evidence. The measured toughness values are
+  24.898, 32.055 and 40.189 MPa√m. Hsieh's normalisation gives $D=0.462$,
+  $d=1.073$ and log-space $R^2=0.99898$. The 16% endpoint follows a
+  large force drop and the load is 30.8% of peak. DUCTCRT and SDEG are
+  effectively one 68.2 mm from the tip at 36 ms, before deletion at the
+  monitored tip at 65 ms. The two other densities give $d=1.013$.
+  Treat the three-point fit as descriptive.
+  [16% damage-field evidence](C:/temp/p1-deletion-replay/density-study/sparse-diagnostic-fields.json)
+  [Density and reference evidence](C:/temp/p1-deletion-replay/density-study/density-study.json)
+  [Density plot](C:/temp/p1-deletion-replay/figures/fcc-density-scaling.pdf)
+- [x] Approve the matched 20%, 25% and 30% FCC density fit for Table 1.
+  Use $d=0.995$ and $D_H=0.411$ and retain the 16% and 40% diagnostics
+  in the audit.
+- [ ] Sign off the verified numerical release with the handoff. The current
+  properties use ASTM’s limiting calibration for triangular, kagome and
+  hexagonal, and Ortega for FCC.
+- [ ] Obtain explicit author approval after the numerical and exhibit checks.
+  Hand off one verified package to Corrections.
   [Handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
 
 ## Convergence and remaining validation
@@ -333,9 +395,9 @@ This replaces accumulated superseded proposals; it is the single task register.
   from the historical ductility values for kagome and hexagonal. A shape-
   preserving guide follows the measured ductility points.
   [Mesh checks and figures](Z:/p1/sims/Ti/Validation/audit/production/convergence/README.md)
-- [ ] Reconcile Appendix B with the active FCC C(T) coarse/fine mesh and
-  qualify metric-specific convergence claims. Archived mesh metadata remain
-  available in the case-level source receipts.
+- [ ] Integrate Appendix B after handoff. The figures and production FCC
+  C(T) C2/F5 mesh are verified. Use the metric-specific convergence scope
+  and separate archived endpoint described in the review and source receipts.
 - [x] Reprocess all 28 UAT and 28 C(T) PSC archives with the source geometry
   and working ordered conversion. Use raw UAT histories for peak stress,
   stiffness and ductility. The C(T) figure displays all 24 values and
@@ -424,12 +486,30 @@ This replaces accumulated superseded proposals; it is the single task register.
 
 ## Manuscript integration
 
+The decision index and model checks in the production review were audited
+against the complete Paper 1 table, frozen benchmarks and discussion
+decisions. After approval, preserve the reviewed inputs through integration.
+The final Table 5 and Figures 10 and 14 use the cohort-relative selection
+receipt. The older embedded screen in deletion-review.json is historical.
+[Independent source cross-check](C:/temp/p1-production-review/tables/closeout-cross-check.json)
+· [Authoritative input map](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md#authoritative-handoff-inputs)
+
+
 - [ ] Give Corrections the approved Mohr–B21 paragraph and table for placement
   in Appendix C immediately after the stiffness-matrix methods. Cite Appendix C
   before the new disorder-conversion appendix in the fracture methods.
   [Appendix C insertion](Z:/p1/sims/Ti/Validation/audit/production/disorder-conversion-appendix/README.md#proposed-insertion-in-appendix-c)
-- [ ] Coordinate one Ortega-based methods section and appendix showing published
-  elastic verification, isotropic ASTM comparison and completed plastic check.
+- [ ] Coordinate the common orthotropic methods section and Appendix E. State
+  the dense deletion endpoint, the elastic-limit comparison with ASTM and
+  the convergence verification for the adopted FCC plastic factor. Keep the
+  constitutive failure strain separate and document the distinct endpoints
+  used for the comparative validation and convergence studies.
+- [ ] Add the fixed-exponent Hsieh and present C(T) prefactors to Table 1,
+  alongside the matched FCC fit (20%, 25% and 30%). Hsieh supplies a
+  reference for the other three topologies. Put the scaling equation and
+  symbol definitions in the main Methods. Keep dimensional toughness in
+  Results.
+  [Table 1 and Methods notes](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md#main-methods-and-table-1-fracture-scaling)
 - [ ] Move UAT/FT validation into Results with periodic markers and disorder
   population ranges. Include final FCC FT, without inventing a Hsieh FCC reference.
   Use median/IQR and5-95% ranges with counts; label as population spread.

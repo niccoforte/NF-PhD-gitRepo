@@ -17,6 +17,7 @@ import pandas as pd
 
 
 TOPOLOGIES = ("tri", "kagome", "hex", "FCC")
+PLOT_TOPOLOGIES = ("hex", "kagome", "tri", "FCC")
 NAMES = {"tri": "Triangular", "kagome": "Kagome", "hex": "Hexagonal", "FCC": "FCC"}
 COLORS = {"tri": "#ff0000", "kagome": "#000000", "hex": "#008000", "FCC": "#0000ff"}
 DESIGNS = (("full", "Full disorder", "", "#ff7f0e"),
@@ -141,7 +142,7 @@ def native_property_records(path, sources):
 
 def plot_ranges(ax, summaries, periodic, mode):
     from matplotlib.lines import Line2D
-    for position, topology in enumerate(TOPOLOGIES):
+    for position, topology in enumerate(PLOT_TOPOLOGIES):
         for offset, (design, _, _, color) in zip((-.15, .15), DESIGNS):
             row = next(r for r in summaries if r["mode"] == mode and r["topology"] == topology and r["design"] == design)
             x = position+offset
@@ -153,7 +154,7 @@ def plot_ranges(ax, summaries, periodic, mode):
             ax.text(x, -.10, str(row["finite_positive_values"]), color=color, ha="center", va="top",
                     transform=ax.get_xaxis_transform(), fontsize=8)
         ax.plot(position, periodic[topology, mode], "D", color="#111111", ms=6, zorder=5)
-    ax.set_xticks(range(4), [NAMES[t] for t in TOPOLOGIES])
+    ax.set_xticks(range(4), [NAMES[t] for t in PLOT_TOPOLOGIES])
     ax.set_xlim(-.5, 3.5)
     values = [float(row[key]) for row in summaries if row["mode"] == mode
               for key in ("min", "max") if row[key] is not None]
@@ -209,7 +210,7 @@ def run_native(root, population_csv, output):
         ax.grid(False)
         if mode == "FT":
             for row in references:
-                ax.plot(TOPOLOGIES.index(row["topology"]), row["ordinate"], "^",
+                ax.plot(PLOT_TOPOLOGIES.index(row["topology"]), row["ordinate"], "^",
                         ms=8, mfc="white", mec="#111111", mew=1.2, zorder=6)
             low, high = ax.get_ylim()
             ax.set_ylim(min(low, min(r["ordinate"] for r in references)),
@@ -253,7 +254,7 @@ def run(root, data_root, output):
     with plt.rc_context(style):
         fig, axes = plt.subplots(2, 2, figsize=(9.4, 7.1))
         fit_styles = {5: ":", 8: "-.", 12: "-"}
-        for ax, topology in zip(axes.flat, TOPOLOGIES):
+        for ax, topology in zip(axes.flat, PLOT_TOPOLOGIES):
             text = []
             for kind in ("ordered", "full_id1"):
                 case = next(r for r in pilot["cases"] if r["lat"] == topology and r["kind"] == kind)
@@ -297,7 +298,7 @@ def run(root, data_root, output):
         fig, ax = plt.subplots(figsize=(8.2, 4.9))
         handles = plot_ranges(ax, summaries, periodic, "FT")
         for row in references:
-            x = TOPOLOGIES.index(row["topology"])
+            x = PLOT_TOPOLOGIES.index(row["topology"])
             ax.plot(x, row["ordinate"], "^", ms=8, mfc="white", mec="#111111", mew=1.2, zorder=6)
         low = min(row["ordinate"] for row in references)
         upper = max(ax.get_ylim()[1], max(row["ordinate"] for row in references))
