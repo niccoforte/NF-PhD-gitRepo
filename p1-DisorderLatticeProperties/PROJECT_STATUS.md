@@ -146,9 +146,12 @@ Read this file for continuation, planning, or handoff work. Durable workflow and
   the equation in the main Methods. Table 1 includes the approved matched
   20%, 25% and 30% FCC fit (d = 0.995, D_H = 0.411). The completed
   closeout audit reconciles the older strain-branch entries, the final
-  modulus sensitivity and the figure/source pointers. The Corrections
-  handoff awaits author approval. Preserve the working data and figure
-  receipts through integration and release verification.
+  modulus sensitivity and the figure/source pointers. The author approved
+  the release and Corrections received it for the v4 Word integration.
+  The shared release contains the checked property and figure sources.
+  The extended FCC deletion replay finished separately with 10,001 qualified
+  C(T) results. Paper 2 scalar consumer reconciliation remains open.
+  [Release manifest](Z:/p1/sims/Ti/Validation/audit/production/paper1-deletion-release/release-manifest.json)
   [Production review](<Z:/p1/sims/Ti/Validation/audit/production/Paper 1 production review.pdf>)
   [Author handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
   The FCC notch cut retains the same

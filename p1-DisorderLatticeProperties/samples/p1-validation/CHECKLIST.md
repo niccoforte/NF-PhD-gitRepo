@@ -95,8 +95,8 @@ This replaces accumulated superseded proposals; it is the single task register.
   verify INP/ODB mesh identity, time support and metric eligibility on
   166 records. Preserve the accepted P1-to-P2 data contract.
   [Prepopulation checks](Z:/p1/sims/Ti/Validation/audit/production/prepopulation-check.md)
-- [ ] Once all checks and population values are final, SimCheck passes the
-  manuscript work to Corrections. Update the methods reference and relevant
+- [ ] Integrate the approved filter schedule in Corrections. Update the
+  methods reference and relevant
   appendix with the approved cutoff table, qualification and its limitations,
   and raw/filtered examples for periodic and disordered UAT and C(T). Apply
   final population and figure changes in that manuscript pass.
@@ -338,11 +338,12 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [x] Verify the updated production-review PDF against the deletion replay,
   including the FCC example, ordered and disorder summaries, independent
   maxima, contour and response selections and $L_F$ results.
-- [ ] Complete the deletion-based C(T) replay for FCC full-disorder IDs
-  1001–9000. Reuse the 2,001 Paper 1 FCC pairs and verify the 10,001-pair
-  export before reconciling Paper 2 scalar consumers by identity, units,
+- [x] Complete the deletion-based C(T) replay for FCC full-disorder IDs
+  1001–9000. The verified 10,001-pair export reuses all 2,001 Paper 1 FCC
+  pairs and gives a qualified C(T) result for each pair.
+  [Verified summary](C:/temp/fcc-extension-deletion-replay/results/full-FCC-summary.json)
+- [ ] Reconcile the separate Paper 2 scalar consumers by identity, units,
   label availability and the existing split.
-  [Run status](C:/temp/fcc-extension-deletion-replay/state.json)
 - [x] Reprocess the archived FCC 30% and 40% density cases. The matched
   20–30% series gives exponent 0.995 and prefactor 0.411. The 40% case
   used a 20% slower ramp and gives exponent 0.985 when added. The 16%
@@ -372,12 +373,13 @@ This replaces accumulated superseded proposals; it is the single task register.
 - [x] Approve the matched 20%, 25% and 30% FCC density fit for Table 1.
   Use $d=0.995$ and $D_H=0.411$ and retain the 16% and 40% diagnostics
   in the audit.
-- [ ] Sign off the verified numerical release with the handoff. The current
-  properties use ASTM’s limiting calibration for triangular, kagome and
-  hexagonal, and Ortega for FCC.
-- [ ] Obtain explicit author approval after the numerical and exhibit checks.
-  Hand off one verified package to Corrections.
+- [x] Obtain the author’s approval and send one verified numerical and
+  manuscript correction package to Corrections. The release uses ASTM’s
+  limiting calibration for triangular, kagome and hexagonal, and Ortega
+  for FCC. Use composite images in v4 in place of figure layout tables.
+  Resolve checked comments and ask the author about any uncertainty.
   [Handoff record](Z:/p1/sims/Ti/Validation/audit/production/handoff-review.md)
+  · [Release manifest](Z:/p1/sims/Ti/Validation/audit/production/paper1-deletion-release/release-manifest.json)
 
 ## Convergence and remaining validation
 
