@@ -6,7 +6,7 @@ At a high level:
 
 - `p1-DisorderLatticeProperties/` generates and post-processes Abaqus finite-element simulations of quasi-disordered 2D lattices.
 - `p2-DisorderML/` trains and diagnoses machine-learning surrogate models that map lattice disorder to mechanical response.
-- `p3-DisorderIcingMitigation/` contains early Abaqus simulation work for disorder-enabled ice-mitigation concepts.
+- `p3-CFRP/` contains analysis of CFRP coupon experiments. The provisional Abaqus icing work is under `misc/Icing-Mitigation/`.
 - `resources/` is the shared package that connects the paper folders.
 
 ## Quick Start
@@ -231,11 +231,11 @@ Do not set these `origin` push URLs globally, because that would affect unrelate
 |       +-- DualOutputs/
 |           +-- A0-HPC-Dual-test.py
 |           +-- test_dual_contract.py
-+-- p3-DisorderIcingMitigation/
++-- p3-CFRP/
 |   +-- AGENTS.md
 |   +-- PROJECT_STATUS.md
-|   +-- SIMscripts/
-|       +-- A1_IcingModels.py
+|   +-- DIC/
+|       +-- run_dic.py
 +-- resources/
     +-- AGENTS.md
     +-- abaqus.py
@@ -1061,19 +1061,30 @@ Important HPC conventions:
 - `ML_RUN_CONTEXT=HPC` records cluster context but must not alter run descriptors or study names.
 - Production GPU jobs should fail clearly if CUDA is unavailable; `--allow-cpu` is for local/debug use.
 
-## Paper 3: Disorder Icing Mitigation
+## Paper 3: CFRP coupon experiments
 
-`p3-DisorderIcingMitigation/` currently contains provisional Abaqus work intended for a future ice-mitigation study:
+Use `p3-CFRP/DIC/run_dic.py` for pilot single-camera 2D correlation and strain
+calculation on numbered grayscale TIFFs. The Windows Pyvale environment uses
+NumPy 2. Keep the main Python environment on the repository's NumPy pin.
 
-```text
-p3-DisorderIcingMitigation/
-+-- AGENTS.md
-+-- PROJECT_STATUS.md
-+-- SIMscripts/
-    +-- A1_IcingModels.py
+```powershell
+python -m venv .venv-pyvale
+.\.venv-pyvale\Scripts\python.exe -m pip install --only-binary=:all: "pyvale==2026.11.2"
+.\.venv-pyvale\Scripts\python.exe p3-CFRP/DIC/run_dic.py CAMERA_DIR CONFIG_JSON NEW_OUTPUT_DIR
 ```
 
-This area is less settled than p1 and p2. The current file is a large Abaqus lattice model with inline geometry, disorder, material, ductile, and fracture logic. The repository does not yet establish a validated icing-interface, adhesion, thermal, cohesive, or de-icing model. Its scientific scope, validation target, and authoritative workflow are `To be confirmed`; read the local `AGENTS.md` and do not infer them from p1.
+The JSON defines `reference_frame`, `frames`, `crop_xyxy` (half-open pixel bounds),
+`exclude_circles_xy_radius` (a possibly empty list of `[x, y, radius]` triplets),
+`seed_xy`, and keyword dictionaries `correlation` and `strain` for the Pyvale 2D
+functions. Use full TIFF pixel coordinates with y down. The output directory
+contains displacement and strain arrays, a frame/source table, and a JSON
+receipt with the Pyvale version and settings. Pairing frames to force requires
+independent timing evidence. Keep experiment settings, images, outputs, and
+pilot reports in their private locations. See [the CFRP guidance](p3-CFRP/AGENTS.md)
+for limits on using exploratory strain results.
+
+The legacy script at `misc/Icing-Mitigation/A1_IcingModels.py` is provisional
+Abaqus CAE work on disorder-enabled ice-mitigation concepts.
 
 ## Shared Package: `resources/`
 

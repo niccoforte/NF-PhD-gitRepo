@@ -10,7 +10,7 @@ state. Durable rules belong in `AGENTS.md`; reusable procedures in `.agents/skil
 
 - `p1-DisorderLatticeProperties/` is the Abaqus FEA, post-processing, and data-generation workflow for quasi-disordered 2D lattices under uniaxial/ductile and compact-tension/fracture loading.
 - `p2-DisorderML/` is the machine-learning and surrogate-modeling workflow built on p1 outputs. It trains and diagnoses curve and field surrogates and contains cluster training/HPO scripts.
-- `p3-DisorderIcingMitigation/` contains early, provisional Abaqus work. Read its `AGENTS.md`; its icing-specific scientific scope is still `To be confirmed`, so do not borrow p1 assumptions or present the current script as a validated icing model.
+- `p3-CFRP/` contains CFRP experimental analysis. Read its `AGENTS.md` before changing the DIC workflow. The provisional icing script is under `misc/Icing-Mitigation/`.
 - `resources/` is the shared package used by p1 and p2. Changes there can affect Abaqus scripts, notebooks, ML training, post-processing, and saved artifact loading.
 
 ## Environment And Imports
